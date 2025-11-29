@@ -1,0 +1,117 @@
+Please enter the name of an actor or actress (or [enter] to quit): Jack Nicholson has starred in 71 films.
+These films are:
+    1.) About Schmidt (2002)
+    2.) AFI Life Achievement Award: A Tribute to Barbra Streisand (2001)
+    3.) America at the Movies (1976)
+    4.) Anger Management (2003)
+    5.) As Good as It Gets (1997)
+    6.) Back Door to Hell (1964)
+    7.) Batman (1989)
+    8.) Blood and Wine (1996)
+    9.) Border, The (1982)
+   10.) Broadcast News (1987)
+
+
+
+
+
+    .... skipping one or more records... 
+
+   62.) Terms of Endearment (1983)
+   63.) Terror in the Aisles (1984)
+   64.) Terror, The (1963)
+   65.) Tommy (1975)
+   66.) Too Soon to Love (1960)
+   67.) Two Jakes, The (1990)
+   68.) Who's Tommy, the Amazing Journey, The (1993)
+   69.) Wild Ride, The (1960)
+   70.) Witches of Eastwick, The (1987)
+   71.) Wolf (1994)
+[Press enter to continue]Jack Nicholson has worked with 2497 other people.
+Those other people are:
+    1.) 'Snub' Pollard
+    2.) Aaron Eckhart
+    3.) Aaron Fiore
+    4.) Aaron Saxon
+    5.) Aaron Sorkin
+    6.) Abdallah Mtulu
+    7.) Abdul Rezkiv
+    8.) Abraham Mishkind
+    9.) Abraham Sofaer
+   10.) Adalberto Cortez
+
+
+
+
+
+    .... skipping one or more records... 
+
+ 2488.) Wyn Costello
+ 2489.) Xander Berkeley
+ 2490.) Ya Parulava
+ 2491.) Yakov Smirnoff
+ 2492.) Yaphet Kotto
+ 2493.) Yeardley Smith
+ 2494.) Yves Montand
+ 2495.) Zachary Pauliks
+ 2496.) Zack Abramowitz
+ 2497.) Zsa Zsa Gabor
+[Press enter to continue]Please enter the name of an actor or actress (or [enter] to quit): Meryl Streep has starred in 57 films.
+These films are:
+    1.) Adaptation. (2002)
+    2.) Ant Bully, The (2006)
+    3.) Artificial Intelligence: AI (2001)
+    4.) Assignment: Rescue (1997)
+    5.) Before and After (1996)
+    6.) Boffo! Tinseltown's Bombs and Blockbusters (2006)
+    7.) Bridges of Madison County, The (1995)
+    8.) Century of Cinema, A (1994)
+    9.) Chaos (2007)
+   10.) Chrysanthemum (1999)
+
+
+
+
+
+    .... skipping one or more records... 
+
+   48.) Prime (2005)
+   49.) River Wild, The (1994)
+   50.) Seduction of Joe Tynan, The (1979)
+   51.) She-Devil (1989)
+   52.) Silkwood (1983)
+   53.) Sophie's Choice (1982)
+   54.) Still of the Night (1982)
+   55.) Stolen Childhoods (2005)
+   56.) Stuck on You (2003)
+   57.) Wanted (2007)
+[Press enter to continue]Meryl Streep has worked with 2465 other people.
+Those other people are:
+    1.) 'Sooz' Owen
+    2.) 'Spider' John Koerner
+    3.) 'Trader Fred' Mascolo
+    4.) A Martinez
+    5.) Aaron Michael Drozin
+    6.) Aaron Scoenfeld
+    7.) Abbe Holmes
+    8.) Abby Mann
+    9.) Abdulla Sunado
+   10.) Adam Alexi-Malle
+
+
+
+
+
+    .... skipping one or more records... 
+
+ 2456.) Ye Liu
+ 2457.) Yolande Bavan
+ 2458.) Yuyuya Nampitijimba
+ 2459.) Zach Tyler
+ 2460.) Zachary Woodlee
+ 2461.) Zack Shada
+ 2462.) Zak Orth
+ 2463.) Zeljko Ivanek
+ 2464.) Zev McAllister
+ 2465.) Zoe Sternbach-Taubman
+[Press enter to continue]Please enter the name of an actor or actress (or [enter] to quit): 
